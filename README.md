@@ -12,7 +12,7 @@ BRANDX packages a brand's identity, design tokens, assets and usage rules in one
 | Format version | `1.0` |
 | Container | ZIP with a restricted Open Packaging Conventions profile |
 | Payloads | UTF-8 JSON, DTCG 2025.10 token documents and local assets |
-| Proposed media type | `application/vnd.brandx+zip` · [registration status](registration/media-type.md) |
+| Media type | `application/vnd.brandx+zip` · [Registration submitted to IANA](registration/media-type.md) |
 
 ## Try a kit
 

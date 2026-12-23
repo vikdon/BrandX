@@ -1,8 +1,10 @@
 # BRANDX media type
 
-**Proposed** · BRANDX 1.0.0 · 23 December 2026 · Viktor Donner
+**Registration submitted to IANA** · BRANDX 1.0.0 · Viktor Donner
 
-The proposed Internet media type for a complete BRANDX kit is `application/vnd.brandx+zip`. A check of the [IANA Media Types registry](https://www.iana.org/assignments/media-types/) on 23 December 2026 found no BRANDX entry. The [structured syntax suffix registry](https://www.iana.org/assignments/media-type-structured-suffix/) lists `+zip`. This specification uses that suffix for the outer container only. Modules do not require individual registrations.
+On 23 December 2026, Viktor Donner submitted a request to IANA to register `application/vnd.brandx+zip` in the vendor tree. IANA has queued the request for processing. Expert review and approval are pending.
+
+The [IANA Media Types registry](https://www.iana.org/assignments/media-types/) lists approved registrations. The [structured syntax suffix registry](https://www.iana.org/assignments/media-type-structured-suffix/) lists `+zip`. This specification uses that suffix for the outer container only. Modules do not require individual registrations.
 
 ## Identification
 
