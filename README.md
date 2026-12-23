@@ -4,7 +4,7 @@
 
 BRANDX packages a brand's identity, design tokens, assets and usage rules in one `.brandx` file. A design tool can read the palette, a video tool can reuse the same colors in a closing title, and an editor can keep modules it does not understand. The kit works offline and has no dependency on a particular application or AI provider.
 
-[vikdon/brandx](https://github.com/vikdon/brandx) · [Read the specification](spec/core.md) · [Open the sample kit](examples/studio.brandx) · [Browse its source](examples/studio/) · [Release history](CHANGELOG.md)
+[Website](https://brandx.vikdon.com/) · [Editor](https://brandx.vikdon.com/editor/) · [Kits](https://github.com/vikdon/BrandX-kits) · [SDKs](https://github.com/vikdon/BrandX-sdk) · [Read the specification](spec/core.md) · [Open the sample kit](examples/studio.brandx) · [Browse its source](examples/studio/) · [Release history](CHANGELOG.md)
 
 | Property | Value |
 | --- | --- |
@@ -14,7 +14,19 @@ BRANDX packages a brand's identity, design tokens, assets and usage rules in one
 | Payloads | UTF-8 JSON, DTCG 2025.10 token documents and local assets |
 | Media type | `application/vnd.brandx+zip` · [Registration submitted to IANA](registration/media-type.md) |
 
-## Try a kit
+## Use BRANDX in an application
+
+Install one SDK to read a kit, resolve design tokens and export an edited copy. Each SDK validates the kit locally.
+
+| Language | Package | Install in your application |
+| --- | --- | --- |
+| JavaScript · Node.js 22+ | [@vikdon/brandx on npm](https://www.npmjs.com/package/@vikdon/brandx) | `npm install @vikdon/brandx` |
+| Python 3.10+ | [vikdon-brandx on PyPI](https://pypi.org/project/vikdon-brandx/) | `python -m pip install vikdon-brandx` |
+| PHP 8.2+ · 64-bit | [vikdon/brandx on Packagist](https://packagist.org/packages/vikdon/brandx) | `composer require vikdon/brandx` |
+
+See the [same color lookup in three languages](https://github.com/vikdon/BrandX-sdk#read-the-same-value-three-ways) or [inspect the rules in a campaign kit](https://github.com/vikdon/BrandX-kits#read-a-campaign-kit).
+
+## Try a kit with the reference CLI
 
 Use Python 3.10 or later. Run the commands from the repository root in an environment where `python` selects that interpreter. The tools use one direct dependency, `jsonschema`. Once installed, validation works offline.
 

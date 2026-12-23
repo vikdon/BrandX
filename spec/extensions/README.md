@@ -4,6 +4,24 @@
 
 A kit can carry any subset of the modules below that includes all declared dependencies. Each module link opens a Fold Studio example. The sample guide cited in these rules is the fictional brand guide represented by this kit. For example, a print shop can use Color System and Print & Packaging without installing any media modules.
 
+## Inspect a module
+
+From the repository root, use the [Python SDK](https://pypi.org/project/vikdon-brandx/) to inspect the [Brand Compliance example](../../examples/studio/extensions/brand-compliance.json). This example reads rule IDs without executing the checks.
+
+```sh
+python -m pip install vikdon-brandx
+```
+
+```python
+from brandx import Kit
+
+kit = Kit.load("examples/studio.brandx")
+for rule in kit.rules("brand-compliance"):
+    print(rule["id"], rule["statement"])
+```
+
+The [SDK operation table](https://github.com/vikdon/BrandX-sdk#common-operations) lists the equivalent JavaScript and PHP accessors. The contract below defines the format independently of the SDKs.
+
 ## Module contract
 
 The [extension schema](../../schemas/extensions.schema.json) selects the profile by `id`. It defines the permitted fields, types, limits and topic vocabulary of every module. The semantic checks below and the [media profiles](media.md) also apply. Each module has its own version. All profiles here accept exactly `"1.0"`. A change in the repository patch version alone does not change this value. Follow the [core compatibility rules](../core.md) for other versions, including optional data preservation.
