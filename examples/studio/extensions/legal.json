@@ -1,0 +1,19 @@
+{
+  "id": "legal",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "check-permissions",
+      "topic": "restriction",
+      "scope": "Imported artwork",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Legal",
+      "when": "always",
+      "statement": "Verify distribution rights for the intended channel.",
+      "check": {
+        "mode": "review",
+        "instructions": "Review the asset license and permitted uses with the rights holder."
+      }
+    }
+  ]
+}

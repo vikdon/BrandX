@@ -1,0 +1,20 @@
+{
+  "id": "layout",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "card-gap",
+      "topic": "spacing",
+      "scope": "Product grids",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Layout",
+      "when": "always",
+      "statement": "Separate adjacent cards by at least one standard gap.",
+      "check": {
+        "mode": "review",
+        "instructions": "Measure the narrowest gap against the resolved dimension."
+      },
+      "tokens": [{"type": "dimension", "ref": "tokens/brand.tokens.json#space.gap"}]
+    }
+  ]
+}

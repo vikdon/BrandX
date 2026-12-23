@@ -1,0 +1,37 @@
+{
+  "id": "generative-ai",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "no-hidden-step",
+      "topic": "exclusion",
+      "scope": "Demonstrations",
+      "obligation": "must-not",
+      "source": "Fold Studio sample guide, Generative AI",
+      "when": "always",
+      "statement": "Do not imply a fold occurred without showing the hands making it.",
+      "check": {
+        "mode": "review",
+        "instructions": "Follow each visible crease back to a demonstrated action."
+      }
+    },
+    {
+      "id": "record-origins",
+      "topic": "provenance",
+      "scope": "Generated assets",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Generative AI",
+      "when": "always",
+      "statement": "Record input sources, permissions, model version and human reviewer.",
+      "check": {"mode": "review", "instructions": "Inspect the asset record before release."}
+    }
+  ],
+  "prompts": [
+    {
+      "id": "overhead-fold",
+      "modality": "video",
+      "template": "Show the maker guiding one sheet into a crisp fold. Keep the closing area clear for the supplied mark.",
+      "references": ["mark"]
+    }
+  ]
+}

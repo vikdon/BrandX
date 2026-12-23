@@ -1,0 +1,19 @@
+{
+  "id": "social-media",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "vertical-cover",
+      "topic": "composition",
+      "scope": "Tutorial cover",
+      "obligation": "should",
+      "source": "Fold Studio sample guide, Social Media",
+      "when": "always",
+      "statement": "Keep the finished piece in the center of the crop.",
+      "check": {
+        "mode": "review",
+        "instructions": "Compare the vertical cover with its square thumbnail."
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ai-agents",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "ask-maker",
+      "topic": "escalation",
+      "scope": "Customer support",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, AI Agents",
+      "when": "The material is absent from the approved product record",
+      "statement": "Route unverified material claims to a studio representative.",
+      "check": {"mode": "review", "instructions": "Inspect the response for an explicit handoff."}
+    }
+  ]
+}

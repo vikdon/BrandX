@@ -1,0 +1,38 @@
+{
+  "brand": {
+    "id": "fold-studio",
+    "name": "Fold Studio",
+    "revision": "2",
+    "description": "A fictional design studio used to demonstrate brand kit exchange."
+  },
+  "metadata": {
+    "author": "Viktor Donner",
+    "modified": "2026-12-23"
+  },
+  "assets": [
+    {
+      "id": "mark",
+      "path": "assets/mark.svg",
+      "source": "Original geometric test asset for the BRANDX reference kit",
+      "rights": {
+        "holder": "Viktor Donner",
+        "license": "CC-BY-4.0"
+      }
+    }
+  ],
+  "logos": [
+    { "role": "primary", "asset": "mark" }
+  ],
+  "colors": [
+    { "role": "foreground", "token": "tokens/brand.tokens.json#palette.ink" },
+    { "role": "background", "token": "tokens/brand.tokens.json#palette.paper" },
+    { "role": "accent", "token": "tokens/brand.tokens.json#palette.accent" }
+  ],
+  "fonts": [
+    {
+      "role": "heading",
+      "family": "tokens/brand.tokens.json#type.family",
+      "weight": "tokens/brand.tokens.json#type.weight"
+    }
+  ]
+}

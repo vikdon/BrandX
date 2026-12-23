@@ -1,0 +1,16 @@
+{
+  "id": "print-packaging",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "stock",
+      "topic": "material",
+      "scope": "Packaging sleeves",
+      "obligation": "should",
+      "source": "Fold Studio sample guide, Print & Packaging",
+      "when": "always",
+      "statement": "Use uncoated stock with a visible grain.",
+      "check": {"mode": "review", "instructions": "Inspect the physical proof in side light."}
+    }
+  ]
+}

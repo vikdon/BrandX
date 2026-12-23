@@ -1,0 +1,19 @@
+{
+  "id": "brand-governance",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "release-owner",
+      "topic": "approval",
+      "scope": "External releases",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Brand Governance",
+      "when": "always",
+      "statement": "Obtain a release decision from the studio editor.",
+      "check": {
+        "mode": "review",
+        "instructions": "Verify the approver name and decision in the release log."
+      }
+    }
+  ]
+}

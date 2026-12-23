@@ -1,0 +1,11 @@
+{
+  "brand": {
+    "id": "fold-studio",
+    "name": "Fold Studio",
+    "revision": "1"
+  },
+  "metadata": {
+    "author": "Viktor Donner",
+    "modified": "2026-12-23"
+  }
+}

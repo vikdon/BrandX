@@ -1,0 +1,16 @@
+{
+  "id": "imagery",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "show-grain",
+      "topic": "photography",
+      "scope": "Paper photography",
+      "obligation": "should",
+      "source": "Fold Studio sample guide, Imagery",
+      "when": "always",
+      "statement": "Preserve visible paper grain at the fold.",
+      "check": {"mode": "review", "instructions": "Inspect a full-resolution crop in the crease area."}
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "typography",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "title-face",
+      "topic": "hierarchy",
+      "scope": "Display headings",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Typography",
+      "when": "always",
+      "statement": "Set the main heading in the title style.",
+      "check": {
+        "mode": "review",
+        "instructions": "Compare the computed typeface, weight and spacing to the linked style."
+      },
+      "tokens": [{"type": "typography", "ref": "tokens/brand.tokens.json#type.title"}]
+    }
+  ]
+}

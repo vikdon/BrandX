@@ -1,0 +1,16 @@
+{
+  "id": "accessibility",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "body-contrast",
+      "topic": "contrast",
+      "scope": "Body copy",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Accessibility",
+      "when": "always",
+      "statement": "Maintain the studio minimum contrast ratio for body copy.",
+      "check": {"mode": "measure", "metric": "contrast-ratio", "operator": "ge", "value": 4.5}
+    }
+  ]
+}

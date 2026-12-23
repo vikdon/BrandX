@@ -1,0 +1,62 @@
+{
+  "id": "ai-video",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "hand-review",
+      "topic": "acceptance",
+      "scope": "Generated tutorials",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, AI Video",
+      "when": "always",
+      "statement": "A human reviewer must verify hand positions and folding continuity.",
+      "check": {
+        "mode": "review",
+        "instructions": "Step through each cut and compare the crease orientation on both sides."
+      }
+    }
+  ],
+  "brief": {
+    "goal": "Teach a first fold.",
+    "audience": "Beginning paper makers",
+    "channel": "Short vertical tutorial",
+    "maxFrames": 300,
+    "profile": "portrait",
+    "callToAction": "verbal-identity#invite"
+  },
+  "storytelling": {
+    "arc": "A flat sheet becomes a standing form.",
+    "beats": ["Show the sheet", "Make the fold", "Invite a first attempt"],
+    "emotion": "Curiosity followed by quiet satisfaction",
+    "exclusions": ["generative-ai#no-hidden-step"]
+  },
+  "scenes": [
+    {
+      "id": "lesson",
+      "subject": "Hands crease a sheet",
+      "minFrames": 90,
+      "maxFrames": 150,
+      "continuity": "Keep the long edge facing the viewer."
+    },
+    {
+      "id": "close",
+      "subject": "Finished form and invitation",
+      "minFrames": 60,
+      "maxFrames": 90,
+      "continuity": "Retain the same surface and orientation.",
+      "component": "closing-card"
+    }
+  ],
+  "cinematography": ["video#overhead"],
+  "visuals": {
+    "colors": ["tokens/brand.tokens.json#palette.ink", "tokens/brand.tokens.json#palette.paper"],
+    "typography": "tokens/brand.tokens.json#type.title",
+    "logo": "mark",
+    "effects": ["edge"]
+  },
+  "motion": [{"scene": "close", "animation": "reveal"}],
+  "audio": [{"scene": "close", "cue": "tap", "syncTo": "reveal"}],
+  "generation": {"prompt": "overhead-fold", "policies": ["generative-ai#record-origins"]},
+  "outputs": [{"profile": "portrait", "accessibility": ["brand-compliance#captions"]}],
+  "compliance": ["brand-compliance#captions", "brand-compliance#craft-review"]
+}

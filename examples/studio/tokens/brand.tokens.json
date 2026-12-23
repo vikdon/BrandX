@@ -1,0 +1,98 @@
+{
+  "palette": {
+    "$type": "color",
+    "ink": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.078431, 0.137255, 0.235294],
+        "hex": "#14233C"
+      }
+    },
+    "paper": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.980392, 0.960784, 0.921569],
+        "hex": "#FAF5EB"
+      }
+    },
+    "accent": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.901961, 0.352941, 0.215686],
+        "hex": "#E65A37"
+      }
+    }
+  },
+  "semantic": {
+    "foreground": { "$value": "{palette.ink}" },
+    "background": { "$value": "{palette.paper}" }
+  },
+  "space": {
+    "$type": "dimension",
+    "hairline": { "$value": { "value": 1, "unit": "px" } },
+    "gap": { "$value": { "value": 16, "unit": "px" } }
+  },
+  "type": {
+    "family": { "$type": "fontFamily", "$value": ["Arial", "sans-serif"] },
+    "weight": { "$type": "fontWeight", "$value": 700 },
+    "leading": { "$type": "number", "$value": 1.2 },
+    "title": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{type.family}",
+        "fontWeight": "{type.weight}",
+        "fontSize": { "value": 2, "unit": "rem" },
+        "letterSpacing": { "value": -0.5, "unit": "px" },
+        "lineHeight": "{type.leading}"
+      }
+    }
+  },
+  "motion": {
+    "fast": { "$type": "duration", "$value": { "value": 240, "unit": "ms" } },
+    "ease": { "$type": "cubicBezier", "$value": [0.22, 1, 0.36, 1] },
+    "fade": {
+      "$type": "transition",
+      "$value": {
+        "duration": "{motion.fast}",
+        "delay": { "value": 0, "unit": "ms" },
+        "timingFunction": "{motion.ease}"
+      }
+    }
+  },
+  "brand": {
+    "stroke": { "$type": "strokeStyle", "$value": "solid" },
+    "outline": {
+      "$type": "border",
+      "$value": {
+        "color": "{semantic.foreground}",
+        "width": "{space.hairline}",
+        "style": "{brand.stroke}"
+      }
+    },
+    "wash": {
+      "$type": "gradient",
+      "$value": [
+        { "color": "{semantic.background}", "position": 0 },
+        { "color": "{palette.accent}", "position": 1 }
+      ]
+    },
+    "shadow": {
+      "$type": "shadow",
+      "$value": {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            { "$ref": "#/palette/ink/$value/components/0" },
+            { "$ref": "#/palette/ink/$value/components/1" },
+            { "$ref": "#/palette/ink/$value/components/2" }
+          ],
+          "alpha": 0.15
+        },
+        "offsetX": { "value": 0, "unit": "px" },
+        "offsetY": { "value": 4, "unit": "px" },
+        "blur": "{space.gap}",
+        "spread": { "value": 0, "unit": "px" }
+      }
+    }
+  }
+}

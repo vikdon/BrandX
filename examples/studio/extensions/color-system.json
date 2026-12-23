@@ -1,0 +1,23 @@
+{
+  "id": "color-system",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "ink-on-paper",
+      "topic": "pairing",
+      "scope": "Light theme",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Color System",
+      "when": "always",
+      "statement": "Use the ink foreground on a paper background.",
+      "check": {
+        "mode": "review",
+        "instructions": "Check the foreground and background roles against the linked pair."
+      },
+      "tokens": [
+        {"type": "color", "ref": "tokens/brand.tokens.json#palette.ink"},
+        {"type": "color", "ref": "tokens/brand.tokens.json#palette.paper"}
+      ]
+    }
+  ]
+}

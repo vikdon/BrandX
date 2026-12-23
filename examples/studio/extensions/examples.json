@@ -1,0 +1,28 @@
+{
+  "id": "examples",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "clear-lockup",
+      "topic": "positive",
+      "scope": "Approved applications",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Examples",
+      "when": "always",
+      "statement": "Place the mark alone on a quiet field.",
+      "check": {"mode": "review", "instructions": "Compare the silhouette with the linked example."},
+      "assets": ["mark"]
+    },
+    {
+      "id": "avoid-stretch",
+      "topic": "negative",
+      "scope": "Unapproved applications",
+      "obligation": "must-not",
+      "source": "Fold Studio sample guide, Examples",
+      "when": "always",
+      "statement": "Do not stretch the mark to fill a wide banner.",
+      "check": {"mode": "review", "instructions": "Compare horizontal and vertical scale factors."},
+      "assets": ["mark"]
+    }
+  ]
+}

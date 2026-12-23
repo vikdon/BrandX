@@ -1,0 +1,19 @@
+{
+  "id": "verbal-identity",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "invite",
+      "topic": "call-to-action",
+      "scope": "Tutorial endings",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Verbal Identity",
+      "when": "always",
+      "statement": "Close with the invitation “Try the fold”.",
+      "check": {
+        "mode": "review",
+        "instructions": "Compare the last spoken or printed line with the approved invitation."
+      }
+    }
+  ]
+}

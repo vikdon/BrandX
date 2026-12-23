@@ -1,0 +1,49 @@
+{
+  "id": "audio",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "paper-only",
+      "topic": "sound",
+      "scope": "Sonic signature",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Audio",
+      "when": "always",
+      "statement": "Use a single dry paper tap without added reverb.",
+      "check": {
+        "mode": "review",
+        "instructions": "Listen for additional notes and long tails after the tap."
+      }
+    },
+    {
+      "id": "voice-consent",
+      "topic": "rights",
+      "scope": "Narration",
+      "obligation": "must-not",
+      "source": "Fold Studio sample guide, Audio",
+      "when": "always",
+      "statement": "Do not synthesize a voice from a reference without separate authorization.",
+      "check": {
+        "mode": "review",
+        "instructions": "Inspect the authorization record before enabling synthesis."
+      }
+    }
+  ],
+  "cues": [
+    {
+      "id": "tap",
+      "kind": "effect",
+      "event": "fold-closes",
+      "character": "A quiet, close-miked tap of thick paper.",
+      "usage": "reference-only",
+      "synthesis": "prohibited"
+    }
+  ],
+  "mix": {
+    "targetLufs": -16,
+    "maxTruePeakDbtp": -1,
+    "duckDb": 6,
+    "fadeIn": "tokens/brand.tokens.json#motion.fast",
+    "fadeOut": "tokens/brand.tokens.json#motion.fast"
+  }
+}

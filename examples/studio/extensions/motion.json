@@ -1,0 +1,33 @@
+{
+  "id": "motion",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "static-end",
+      "topic": "reduced-motion",
+      "scope": "Logo reveals",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Motion",
+      "when": "The viewer requests reduced motion",
+      "statement": "Replace the reveal with its end state.",
+      "check": {
+        "mode": "review",
+        "instructions": "Preview with reduced motion enabled and check for a stationary mark."
+      },
+      "assets": ["mark"]
+    }
+  ],
+  "animations": [
+    {
+      "id": "reveal",
+      "kind": "logo",
+      "asset": "mark",
+      "trigger": "fold-closes",
+      "duration": "tokens/brand.tokens.json#motion.fast",
+      "easing": "tokens/brand.tokens.json#motion.ease",
+      "repeat": 1,
+      "reducedMotion": "show-end",
+      "keyframes": [{"at": 0, "opacity": 0, "y": 0.04}, {"at": 1, "opacity": 1, "y": 0}]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "spatial-3d",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "paper-finish",
+      "topic": "material",
+      "scope": "Virtual product models",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, 3D & Spatial",
+      "when": "always",
+      "statement": "Represent the paper surface with a matte finish.",
+      "check": {
+        "mode": "review",
+        "instructions": "Rotate the model under a point light and check for mirror reflections."
+      }
+    }
+  ]
+}

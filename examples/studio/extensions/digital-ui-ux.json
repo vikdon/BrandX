@@ -1,0 +1,20 @@
+{
+  "id": "digital-ui-ux",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "focus-ring",
+      "topic": "state",
+      "scope": "Keyboard focus",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Digital UI/UX",
+      "when": "always",
+      "statement": "Keep a visible outline on the active control.",
+      "check": {
+        "mode": "review",
+        "instructions": "Tab through every action and verify the focus indicator."
+      },
+      "tokens": [{"type": "color", "ref": "tokens/brand.tokens.json#palette.ink"}]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "e-commerce",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "real-scale",
+      "topic": "photography",
+      "scope": "Product galleries",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, E-commerce",
+      "when": "always",
+      "statement": "Include one frame showing the finished piece in a hand.",
+      "check": {"mode": "review", "instructions": "Identify a hand-scale reference in the gallery."}
+    }
+  ]
+}

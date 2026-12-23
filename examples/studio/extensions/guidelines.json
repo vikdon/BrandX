@@ -1,0 +1,20 @@
+{
+  "id": "guidelines",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "protect-mark",
+      "topic": "usage",
+      "scope": "All public artwork",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Guidelines",
+      "when": "always",
+      "statement": "Keep the original proportions of the folded mark.",
+      "check": {
+        "mode": "review",
+        "instructions": "Compare the rendered silhouette against the master artwork."
+      },
+      "assets": ["mark"]
+    }
+  ]
+}

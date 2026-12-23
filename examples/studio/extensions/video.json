@@ -1,0 +1,67 @@
+{
+  "id": "video",
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "overhead",
+      "topic": "camera",
+      "scope": "Demonstration shots",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Video",
+      "when": "always",
+      "statement": "Frame the work surface directly from above in soft side light.",
+      "check": {"mode": "review", "instructions": "Check that the crease and both hands stay in focus."}
+    },
+    {
+      "id": "soft-shadow",
+      "topic": "effects",
+      "scope": "Closing title",
+      "obligation": "must",
+      "source": "Fold Studio sample guide, Video",
+      "when": "always",
+      "statement": "Keep the title shadow soft and neutral.",
+      "check": {"mode": "review", "instructions": "Inspect the edge of each letter for a hard outline."}
+    }
+  ],
+  "profiles": [
+    {
+      "id": "portrait",
+      "width": 1080,
+      "height": 1920,
+      "fps": {"numerator": 30, "denominator": 1},
+      "dynamicRange": "sdr",
+      "primaries": "bt709",
+      "safeArea": {"top": 0.08, "right": 0.06, "bottom": 0.18, "left": 0.06},
+      "captions": "required"
+    }
+  ],
+  "effects": [
+    {
+      "id": "edge",
+      "type": "shadow",
+      "parameters": [{"name": "blur", "value": 6, "unit": "px", "min": 3, "max": 8}],
+      "reference": "video#soft-shadow",
+      "fallback": "omit"
+    }
+  ],
+  "components": [
+    {
+      "id": "closing-card",
+      "kind": "outro",
+      "slots": [
+        {"id": "invitation", "kind": "text", "required": true},
+        {"id": "symbol", "kind": "image", "required": true}
+      ],
+      "effects": ["edge"],
+      "typography": "tokens/brand.tokens.json#type.title",
+      "color": "tokens/brand.tokens.json#palette.ink"
+    }
+  ],
+  "editing": {
+    "minShotFrames": 30,
+    "maxShotFrames": 150,
+    "rhythm": "Hold each fold until its edge settles.",
+    "transition": "tokens/brand.tokens.json#motion.fade",
+    "cutOnEvent": "fold-closes"
+  }
+}
